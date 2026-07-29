@@ -16,6 +16,9 @@ public class Day1 {
 }
 
 
+// We write classes in parcal naming convention.
+// We write function and variable in camen naming convention.
+
 ///////////////////////////////////////////////////////////////////////////////////
 
 // Chapter-1
@@ -23,7 +26,7 @@ public class Day1 {
 //  The value of a variable can change during program execution.
 // int number=8
 
-
+ 
 // Data Type
 // A data type specifies the type of data that a variable can store.
 // int=1,2,3,4,5
@@ -66,11 +69,11 @@ public class Day1 {
 // Q.Write a java program to add three number.
 
  class Add3numbers {
-    public static void main(String[] args) {
-        int a=10;
-        int b=20;
-        int c=30;
-        int sum=a+b+c;
-        System.out.println(sum);
-    }
+  public static void main (String[] args){
+    int a= 10;
+    int b=20;
+    int c=30;
+    int sum=a+b+c;
+    System.out.println(sum);
+   }
 }
