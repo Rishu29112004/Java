@@ -1,3 +1,4 @@
+//Sum by using user input...
 import java.util.Scanner;
 
 public class Day2 {
