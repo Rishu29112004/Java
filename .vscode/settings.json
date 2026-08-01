@@ -6,5 +6,28 @@
     "strings": "off"
   },
   "editor.suggestOnTriggerCharacters": false,
-  "editor.acceptSuggestionOnEnter": "off"
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.tabCompletion": "off",
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none",
+  "editor.parameterHints.enabled": false,
+  "editor.suggest.showWords": false,
+  "editor.suggest.showSnippets": false,
+  "editor.suggest.showKeywords": false,
+  "antigravity.inlineCompletion.enabled": false,
+  "gemini.inlineCompletions.enabled": false,
+  "gemini.codeAssist.inlineCompletions.enabled": false,
+  "cloudcode.enableInlineCompletion": false,
+  "[java]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": {
+      "other": "off",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "editor.snippetSuggestions": "none",
+    "editor.wordBasedSuggestions": "off"
+  }
 }
