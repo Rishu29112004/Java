@@ -29,5 +29,6 @@
     "editor.parameterHints.enabled": false,
     "editor.snippetSuggestions": "none",
     "editor.wordBasedSuggestions": "off"
-  }
+  },
+  "java.debug.settings.onBuildFailureProceed": true
 }
