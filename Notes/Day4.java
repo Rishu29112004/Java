@@ -22,18 +22,34 @@ import java.util.Scanner;
 
 
 // 2. Leap Year Check
-public class Day4{
-    public static void main (String srt[]){
-        Scanner year=new Scanner(System.in);
+// public class Day4{
+//     public static void main (String srt[]){
+//         Scanner year=new Scanner(System.in);
 
-        System.out.println("Enter year:");
-        int num=year.nextInt();
+//         System.out.println("Enter year:");
+//         int num=year.nextInt();
        
-        if(num % 400 == 0 || (num % 4==0 && num % 100 !=0)){
-            System.out.println("Leap Year");
+//         if(num % 400 == 0 || (num % 4==0 && num % 100 !=0)){
+//             System.out.println("Leap Year");
+//         }
+//         else{
+//             System.out.println("Not a leap year");
+//         }
+//     }
+// }
+
+
+
+// 3. 3. Sum of Digits
+
+public class Day4{
+    public static void main (String are[]){
+         int[] a = {1, 2, 3, 4, 5};
+        int sum=0;
+        for(int i=0; i<=a.length-1; i++){
+              sum+=a[i];
+              
         }
-        else{
-            System.out.println("Not a leap year");
-        }
+        System.out.println("Sum of num:"+sum);
     }
 }
