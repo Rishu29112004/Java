@@ -48,14 +48,30 @@
 
 // for -each loop mainly use to perform loop in array elements
 
-public class Looping {
-     public static void main (String args[]){
-        int arr[]={1,2,3,4,5};
+// public class Looping {
+//      public static void main (String args[]){
+//         int arr[]={1,2,3,4,5};
         
-        for(int a: arr){
-             System.out.println("Hehe"+a);
-             a++;
+//         for(int a: arr){
+//              System.out.println("Hehe"+a);
+//              a++;
+//         }
+//      }   
+// }
+
+
+// nessted for loop is a loop which contain another loop insite it.
+
+public class Looping{
+    public static void main (String []args){
+        int a,b;
+        for(a=1; a<=5; a++){
+            for(b=1; b<=5; b++){
+                System.out.print("*");
+            }
+            System.out.println("*");
+
         }
-     }   
+    }
 }
 
