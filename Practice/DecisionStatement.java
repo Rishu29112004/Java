@@ -58,3 +58,30 @@
 // }
     
 
+
+// Nested if else statement - in this statement if else statement contain one more if else statement inside it.
+
+import java.util.Scanner;
+public class DecisionStatement{
+    public static void main (String []args){
+        System.out.print("Enter your age:");
+          Scanner sc=new Scanner(System.in);
+          int age=sc.nextInt();
+
+          if(age>=18){
+            System.out.println("Your are 18+");
+            System.out.print("You want driving licence? Y/N ");
+            Scanner ans=new Scanner(System.in);
+            String res=ans.next();
+             if(res.equalsIgnoreCase("Y")){
+                System.out.println("Approved");
+             }
+             else{
+                System.out.println("Not Approved");
+             }
+          }
+          else{
+                System.out.print("Fucked up!");
+          }
+    }
+}
